@@ -201,8 +201,8 @@ export default function ResumePage() {
             시스템(MISO)의 메모리·파운더리 라인 품질 메뉴를 Spring Boot + Vue.js 기반 풀스택으로
             개발·운영하고 있습니다. 자동 TIP 판정 배치(스케줄러)와 3개 탭 신규 메뉴를 풀스택으로
             개발하고, 노후 C#·Python 기반 계측 변경점 의뢰·관리 시스템을 Java/Spring Boot +
-            Vue.js로 이관하며 분석 화면을 개선했습니다. 억 단위 데이터를 다루는 MSSQL·Oracle·
-            PostgreSQL 다중 DB 라우팅과 외부 DB → 사내 DB 데이터 마이그레이션, 외부 업체용 조회
+            Vue.js로 이관하며 분석 화면을 개선했습니다. 억 단위 데이터를 다루는
+            MSSQL·Oracle·PostgreSQL 다중 DB 라우팅과 외부 DB → 사내 DB 데이터 마이그레이션, 외부 업체용 조회
             View·읽기 전용 계정 구성, Elastic + OpenTelemetry 기반 로그·모니터링 체계 연동까지
             담당하고 있습니다.
           </p>
