@@ -197,11 +197,14 @@ export default function ResumePage() {
             책임지는 역할을 수행해왔습니다.
             <br /><br />
             헥사고날 아키텍처와 컨테이너 기반 배포 환경을 직접 설계·적용하며 아키텍처와 인프라
-            영역까지 역량을 넓혀왔고, 현재는 <b>㈜인큐브</b>에서 반도체·디스플레이 제조 운영 관리
-            시스템(MISO)의 품질관리·변경점 관리 모듈을 Spring Boot + Vue.js 기반 풀스택으로
-            개발하고 있습니다. 노후 C# 기반 변경점 관리 시스템을 Java/Spring Boot로 이관해
-            안정화하고, MSSQL·PostgreSQL 다중 DB 환경에서 억 단위 데이터를 다루며 외부 DB →
-            사내 DB 데이터 마이그레이션과 공통 상수 관리 구조 구축을 담당하고 있습니다.
+            영역까지 역량을 넓혀왔고, 현재는 <b>㈜인큐브</b>에서 반도체·디스플레이 제조·계측 관리
+            시스템(MISO)의 메모리·파운더리 라인 품질 메뉴를 Spring Boot + Vue.js 기반 풀스택으로
+            개발·운영하고 있습니다. 자동 TIP 판정 배치(스케줄러)와 3개 탭 신규 메뉴를 풀스택으로
+            개발하고, 노후 C#·Python 기반 계측 변경점 의뢰·관리 시스템을 Java/Spring Boot +
+            Vue.js로 이관하며 분석 화면을 개선했습니다. 억 단위 데이터를 다루는 MSSQL·Oracle·
+            PostgreSQL 다중 DB 라우팅과 외부 DB → 사내 DB 데이터 마이그레이션, 외부 업체용 조회
+            View·읽기 전용 계정 구성, Elastic + OpenTelemetry 기반 로그·모니터링 체계 연동까지
+            담당하고 있습니다.
           </p>
         </section>
 
@@ -212,7 +215,8 @@ export default function ResumePage() {
               <p className="r-section-title">Core Skills</p>
               <div className="r-chips">
                 {["Java", "Spring", "Spring Boot", "eGovFrame", "MyBatis", "Quartz", "Maven",
-                  "Vue.js", "JavaScript", "MSSQL", "PostgreSQL", "MySQL", "MariaDB", "Redis"].map((s) => (
+                  "Vue.js", "JavaScript", "MSSQL", "Oracle", "PostgreSQL", "MySQL", "MariaDB", "Redis",
+                  "Elastic", "OpenTelemetry"].map((s) => (
                   <span key={s} className="r-chip">{s}</span>
                 ))}
               </div>
@@ -239,19 +243,20 @@ export default function ResumePage() {
               <p className="r-entry-name">제조 운영 관리 시스템 (MISO)</p>
               <span className="r-entry-period">2026.06 – 재직중</span>
             </div>
-            <p className="r-entry-meta">㈜인큐브 · 반도체·디스플레이 제조 운영 관리 시스템 · 품질관리·변경점 관리</p>
+            <p className="r-entry-meta">㈜인큐브 · 반도체·디스플레이 제조·계측 관리 시스템 · 메모리·파운더리 라인 품질 메뉴</p>
 
             <div className="r-row">
               <span className="r-k">담당 역할</span>
-              <span className="r-v">Spring Boot + Vue.js 기반 품질·변경점 관리 기능 신규 개발 및 유지보수 (풀스택 개발)</span>
+              <span className="r-v">메모리·파운더리 라인 품질 메뉴 풀스택 개발 및 운영 (Spring Boot + Vue.js)</span>
             </div>
             <div className="r-row">
               <span className="r-k">주요 업무</span>
               <div className="r-v">
                 <ul className="r-ul">
-                  <li><b>레거시 이관</b>: 노후화된 C# 기반 변경점 관리 시스템을 Java/Spring Boot + Vue.js 웹 환경으로 이관 및 안정화</li>
-                  <li><b>다중 DB &amp; 데이터 마이그레이션</b>: 억 단위 대용량 데이터를 다루는 MSSQL·PostgreSQL 다중 DB 환경 개발 및 외부 DB → 사내 DB 데이터 마이그레이션 수행</li>
-                  <li><b>공통 상수 관리</b>: 서비스 전반에서 사용하는 공통 상수를 중앙에서 관리할 수 있는 구조·화면 개발로 유지보수성 개선</li>
+                  <li><b>신규 기능 및 배치 개발</b>: 자동 TIP 판정 배치(스케줄러) 및 이상 스텝 제어·관리 제품·휴일 관리 3개 탭 풀스택 개발, Admin 서버·클라이언트 공통 상수 통합 관리 기능 구축</li>
+                  <li><b>레거시 이관 및 워크플로우</b>: 노후 C#·Python 기반 파운더리 계측 변경점 의뢰·관리 시스템을 Java/Spring Boot + Vue.js로 이관하고 분석 화면(데이터 시각화·통계 검정 그리드) 개선, 메모리 라인 변경점 등록~Close 다단계 워크플로우·결재 승인·3단계 Cascading Dropdown UI·판정 완료 메일 구현</li>
+                  <li><b>다중 DB·데이터 연동 및 모니터링</b>: 억 단위 MSSQL·Oracle·PostgreSQL 다중 DB 라우팅 및 외부 DB → 사내 DB 마이그레이션, 외부 업체용 조회 View·읽기 전용 계정 구성, Elastic + OpenTelemetry(OTel) 기반 로그·모니터링 체계 연동</li>
+                  <li><b>대용량 처리 및 운영(VOC)</b>: ExcelUtil(SXSSF) 스트리밍 대용량 Excel 내보내기 및 YMS 연동 CSV 다운로드, 현업 VOC 실시간 분석·대응으로 서비스 품질 유지</li>
                 </ul>
               </div>
             </div>
