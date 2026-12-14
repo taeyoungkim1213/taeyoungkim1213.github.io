@@ -241,7 +241,7 @@ export default function ResumePage() {
           <div className="r-entry">
             <div className="r-entry-top">
               <p className="r-entry-name">제조 운영 관리 시스템 (MISO)</p>
-              <span className="r-entry-period">2026.06 – 재직중</span>
+              <span className="r-entry-period">2026.06 – 재직중 · 9명</span>
             </div>
             <p className="r-entry-meta">㈜인큐브 · 반도체·디스플레이 제조·계측 관리 시스템 · 메모리·파운더리 라인 품질 메뉴</p>
 
