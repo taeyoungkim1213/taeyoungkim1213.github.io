@@ -10,7 +10,7 @@ const SKILLS = [
   { category: "Language ", items: ["Java", "JavaScript", "SQL"] },
   { category: "Framework", items: ["Spring Boot", "Vue.js", "MyBatis"] },
   { category: "DB       ", items: ["MSSQL", "Oracle", "PostgreSQL", "MySQL", "Redis"] },
-  { category: "Monitor  ", items: ["Elastic", "OpenTelemetry"] },
+  { category: "Monitor  ", items: ["Elastic"] },
   { category: "Infra    ", items: ["Docker"] },
   { category: "CI/CD    ", items: ["GitHub Actions"] },
 ];

@@ -216,7 +216,7 @@ export default function ResumePage() {
               <div className="r-chips">
                 {["Java", "Spring", "Spring Boot", "eGovFrame", "MyBatis", "Quartz", "Maven",
                   "Vue.js", "JavaScript", "MSSQL", "Oracle", "PostgreSQL", "MySQL", "MariaDB", "Redis",
-                  "Elastic", "OpenTelemetry"].map((s) => (
+                  "Elastic"].map((s) => (
                   <span key={s} className="r-chip">{s}</span>
                 ))}
               </div>
