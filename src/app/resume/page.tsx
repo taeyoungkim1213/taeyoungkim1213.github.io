@@ -256,7 +256,7 @@ export default function ResumePage() {
                   <li><b>신규 기능 및 배치 개발</b>: 자동 TIP 판정 배치(스케줄러) 및 이상 스텝 제어·관리 제품·휴일 관리 3개 탭 풀스택 개발, Admin 서버·클라이언트 공통 상수 통합 관리 기능 구축</li>
                   <li><b>레거시 이관 및 워크플로우</b>: 노후 C#·Python 기반 파운더리 계측 변경점 의뢰·관리 시스템을 Java/Spring Boot + Vue.js로 이관하고 분석 화면(데이터 시각화·통계 검정 그리드) 개선, 메모리 라인 변경점 등록~Close 다단계 워크플로우·결재 승인·3단계 Cascading Dropdown UI·판정 완료 메일 구현</li>
                   <li><b>다중 DB·데이터 연동 및 모니터링</b>: 억 단위 MSSQL·Oracle·PostgreSQL 다중 DB 라우팅 및 외부 DB → 사내 DB 마이그레이션, 외부 업체용 조회 View·읽기 전용 계정 구성, Elastic + OpenTelemetry(OTel) 기반 로그·모니터링 체계 연동</li>
-                  <li><b>대용량 처리 및 운영(VOC)</b>: ExcelUtil(SXSSF) 스트리밍 대용량 Excel 내보내기 및 YMS 연동 CSV 다운로드, 현업 VOC 실시간 분석·대응으로 서비스 품질 유지</li>
+                  <li><b>운영 및 VOC 대응</b>: 현업 VOC 실시간 분석·대응으로 서비스 품질 유지</li>
                 </ul>
               </div>
             </div>
